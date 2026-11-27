@@ -4,8 +4,12 @@
 	 viewBox="0 0 500 500" style="enable-background:new 0 0 500 500;" xml:space="preserve">
 <style type="text/css">
 	.st0{fill:#05498C;}
-	@media (prefers-color-scheme: dark) {
+	/* High contrast only; ordinary dark mode does not change the logo. */
+	@media (prefers-contrast: more), (forced-colors: active) {
 		.st0{fill:#000000;}
+	}
+	@media (forced-colors: active) {
+		:root{forced-color-adjust:none;}
 	}
 	.st1{clip-path:url(#SVGID_00000171695354521652519870000004979365700106266761_);fill:#FFFFFF;}
 	.st2{fill:#FFFFFF;}
